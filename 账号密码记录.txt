@@ -1,0 +1,7 @@
+(venv) E:\pythonProject_E\host_management_system>python manage.py createsuperuser
+用户名: maomao
+电子邮件地址: maomaoheiheihei@gmail.com
+Password: 
+Password (again):
+Superuser created successfully.
+123456
